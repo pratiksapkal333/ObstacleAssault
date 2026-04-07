@@ -15,8 +15,11 @@ AMovingPlatform::AMovingPlatform()
 void AMovingPlatform::BeginPlay()
 {
 	Super::BeginPlay();
-	UE_LOG(LogTemp, Display, TEXT("Welcome to Obstacle Assult"));
-	UE_LOG(LogTemp, Display, TEXT("Climb up the height"));
+
+	int lives = 10;
+	UE_LOG(LogTemp, Display, TEXT("Number of Lives remain : %d"), lives);
+	UE_LOG(LogTemp, Warning, TEXT("Welcome to Obstacle Assult"));
+	UE_LOG(LogTemp, Error, TEXT("Climb up the height"));
 	
 }
 
